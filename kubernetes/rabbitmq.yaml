@@ -33,6 +33,13 @@ spec:
       containers:
         - name: rabbitmq
           image: rabbitmq:3.10-rc-management-alpine
+          ports:
+          - name: rabbitmq
+            containerPort: 5672
+            protocol: TCP
+          - name: rabbitmq-admin
+            containerPort: 15672
+            protocol: TCP
           resources:
             limits:
               cpu: 100m
