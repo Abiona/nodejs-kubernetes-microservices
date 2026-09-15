@@ -9,7 +9,7 @@ spec:
   ports:
     - protocol: TCP
       port: 3001
-      targetPort: 3001
+      targetPort: 80
 ---
 apiVersion: apps/v1
 kind: Deployment
@@ -30,7 +30,7 @@ spec:
           image: nginx:latest
           ports:
           - name: http
-            containerPort: 3001
+            containerPort: 80
             protocol: TCP
           resources:
             limits:
